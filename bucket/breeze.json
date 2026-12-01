@@ -1,13 +1,13 @@
 {
-    "version": "3.1.1",
+    "version": "3.1.2",
     "description": "Breeze - a Flutter-based comic reader that loads multiple comic sources through plugins.",
     "homepage": "https://github.com/breeze-project-org/Breeze",
     "license": "MPL-2.0",
     "depends": "innounp",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/windows-installer-v3.1.1.exe",
-            "hash": "360a13e27bd5ea5a91e318288b4c8239e4255cdd2b7264f150a99ebd19d59e33"
+            "url": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/windows-installer-v3.1.2.exe",
+            "hash": "f6794a6df53091cc469877a98c0b71d1d17ae29bb7e8e3e1aa7d357abf29f98c"
         }
     },
     "installer": {
