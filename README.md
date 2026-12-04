@@ -15,6 +15,7 @@ scoop bucket add piggy https://github.com/keenis/piggy
 | `diskgenius-cn` | DiskGenius 中文版 — partition manager / data recovery (free tier) |
 | `dns-benchmark` | dnspy — bulk DNS resolver benchmark with a visual dashboard |
 | `ghost-downloader-3` | Ghost Downloader — cross-platform downloader (PySide6, browser extension) |
+| `lunabox` | LunaBox — visual novel library manager with playtime stats (portable, DuckDB-backed) |
 | `mpv_PlayKit` | mpv-lazy config bundle (shaders, filters, Chinese-annotated conf) |
 | `mygo-music` | Native plugin-extensible music player |
 | `ths-ai` | 同花顺AI版 — the stock client formerly known as 同花顺远航版 |
@@ -33,3 +34,10 @@ scoop bucket add piggy https://github.com/keenis/piggy
   reinstalled to pick up this one.
 - `mpv_PlayKit` keeps the upstream project's camelCase name rather than this bucket's
   lowercase-hyphen style, so that it stays greppable against the upstream repo.
+- `lunabox` stores its data next to the exe, so the manifest redirects the data root with
+  the app's own `LUNABOX_PORTABLE_ROOT` env var (`env_set`) instead of file-level `persist`.
+  Two reasons: `lunabox.db` is DuckDB, which rejects the zero-byte placeholder Scoop needs
+  to persist a not-yet-existing file; and the app rewrites `appconf.json` via
+  temp-file-plus-rename, which silently breaks a hard link. Side effect: the env var is
+  user-wide while installed, and the data dir `%SCOOP%\persist\lunabox` is not tracked by
+  Scoop, so `scoop uninstall` leaves it behind.
