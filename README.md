@@ -14,6 +14,7 @@ scoop bucket add piggy https://github.com/keenis/piggy
 | `cloudy` | Third-party NetEase Cloud Music client (liquid-glass UI) |
 | `diskgenius-cn` | DiskGenius 中文版 — partition manager / data recovery (free tier) |
 | `dns-benchmark` | dnspy — bulk DNS resolver benchmark with a visual dashboard |
+| `ghost-downloader-3` | Ghost Downloader — cross-platform downloader (PySide6, browser extension) |
 | `mpv_PlayKit` | mpv-lazy config bundle (shaders, filters, Chinese-annotated conf) |
 | `mygo-music` | Native plugin-extensible music player |
 | `ths-ai` | 同花顺AI版 — the stock client formerly known as 同花顺远航版 |
