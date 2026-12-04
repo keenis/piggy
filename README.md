@@ -40,4 +40,5 @@ scoop bucket add piggy https://github.com/keenis/piggy
   to persist a not-yet-existing file; and the app rewrites `appconf.json` via
   temp-file-plus-rename, which silently breaks a hard link. Side effect: the env var is
   user-wide while installed, and the data dir `%SCOOP%\persist\lunabox` is not tracked by
-  Scoop, so `scoop uninstall` leaves it behind.
+  Scoop, so `scoop uninstall` leaves it behind. Upgrade with `scoop update`, not with the
+  bundled `LunaBoxUpdater.exe`, which would replace files Scoop thinks it owns.
