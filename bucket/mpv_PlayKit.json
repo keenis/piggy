@@ -1,5 +1,5 @@
 {
-    "##": "File associations are registered by calling mpv.com directly: the installer\\*.bat shipped upstream end with `pause`, which blocks a non-interactive Scoop install until it is killed, leaving the app marked as 'Install failed'.",
+    "##": "File associations are registered by calling mpv.com directly: the installer\\*.bat shipped upstream end with `pause`, which blocks a non-interactive Scoop install until it is killed, leaving the app marked as 'Install failed'. The name keeps the upstream camelCase (mpv_PlayKit) rather than this bucket's lowercase-hyphen style, so it stays greppable against the upstream repo.",
     "version": "20260510",
     "description": "🔄 mpv player 播放器折腾记录 windows conf ； 中文注释配置 汉化文档 快速帮助入门 ； mpv-lazy 懒人包 win10 x64 config ； 着色器 shader 滤镜 filter 整合方案",
     "homepage": "https://github.com/hooke007/mpv_PlayKit",
