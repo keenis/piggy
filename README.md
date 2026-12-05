@@ -28,7 +28,7 @@ scoop bucket add piggy https://github.com/keenis/piggy
 
 ## Notes
 
-- 除 `ths-ai` 外都由 Excavator 自动更新；`ths-ai` 因上游版本接口滞后于下载 CDN，改为手动钉版本（见清单里的 `##`）。
+- 全部由 Excavator 自动更新。`ths-ai` 的版本号只存在于 CDN 文件名里，`checkver` 用脚本跟随 `download/id/275` 的 302 读取，别改用 `voyageversion` 接口（滞后于 CDN）。
 - `mpv_PlayKit` 保留上游 camelCase 名，方便跟仓库对照。
 - 数据在安装目录外、无需 `persist`：`animeko`（`%APPDATA%\Him188\Ani`）、`subtitle-renamer`（`%APPDATA%\com.nuthx.subtitle-renamer`）。
 - `lunabox` 用 `env_set` 把数据根指向 persist，升级请走 `scoop update`，别用内置更新器。
