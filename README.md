@@ -19,6 +19,8 @@ scoop bucket add piggy https://github.com/keenis/piggy
 | `lunabox` | LunaBox — visual novel library manager with playtime stats (portable, DuckDB-backed) |
 | `mpv_PlayKit` | mpv-lazy config bundle (shaders, filters, Chinese-annotated conf) |
 | `mygo-music` | Native plugin-extensible music player |
+| `nattypetester` | NatTypeTester — check the NAT type of the current network (STUN, self-contained) |
+| `subtitle-renamer` | Subtitle Renamer — batch subtitle renaming with simplified/traditional detection |
 | `ths-ai` | 同花顺AI版 — the stock client formerly known as 同花顺远航版 |
 | `tubatools` | 图吧工具箱 — WinUI 3 rebuild of the PC hardware diagnostics toolbox |
 | `yuumi` | Yuumi — League of Legends in-game companion (Tauri, portable zip) |
@@ -44,6 +46,11 @@ scoop bucket add piggy https://github.com/keenis/piggy
   (`c8bf018c…`) no longer matches the file being served; the one here is the current
   `fed54459…`. The app keeps its state beside the exe only if `Data\.config_location`
   contains `AppRoot`, which `post_install` writes so `persist: Data` can hold it.
+- `nattypetester` and `subtitle-renamer` came over from `hoilc_scoop-lemon` too, which now
+  only keeps `unlock-music`. `nattypetester` is self-contained (upstream publishes with
+  `dotnet publish -r win-x64`, which implies `SelfContained`), so no `windowsdesktop-runtime`
+  suggest is carried. `subtitle-renamer` keeps its config in
+  `%APPDATA%\com.nuthx.subtitle-renamer`, outside the install dir, so no persist either.
 - `mpv_PlayKit` keeps the upstream project's camelCase name rather than this bucket's
   lowercase-hyphen style, so that it stays greppable against the upstream repo.
 - `lunabox` stores its data next to the exe, so the manifest redirects the data root with
