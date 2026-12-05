@@ -23,6 +23,7 @@ scoop bucket add piggy https://github.com/keenis/piggy
 | `subtitle-renamer` | Subtitle Renamer — batch subtitle renaming with simplified/traditional detection |
 | `ths-ai` | 同花顺AI版 — the stock client formerly known as 同花顺远航版 |
 | `tubatools` | 图吧工具箱 — WinUI 3 rebuild of the PC hardware diagnostics toolbox |
+| `unlock-music` | Unlock Music CLI (`um`) — decrypt encrypted music files |
 | `yuumi` | Yuumi — League of Legends in-game companion (Tauri, portable zip) |
 
 ## Notes
@@ -51,6 +52,13 @@ scoop bucket add piggy https://github.com/keenis/piggy
   `dotnet publish -r win-x64`, which implies `SelfContained`), so no `windowsdesktop-runtime`
   suggest is carried. `subtitle-renamer` keeps its config in
   `%APPDATA%\com.nuthx.subtitle-renamer`, outside the install dir, so no persist either.
+- `unlock-music` wraps a Gitea-hosted project (`git.um-react.app`), so it has no GitHub
+  checkver: the version comes from a regex on `/releases/latest`, and `autoupdate` reads
+  the vendor's own `sha256sum.txt`.
+- Audit of everything taken over from `hoilc_scoop-lemon` (now zero apps depend on it):
+  hashes were re-checked against the live assets for all six manifests. Only `tubatools`
+  was actually broken (re-uploaded asset, stale pin); `nattypetester` merely carried a
+  pointless `windowsdesktop-runtime` suggest; the rest were correct.
 - `mpv_PlayKit` keeps the upstream project's camelCase name rather than this bucket's
   lowercase-hyphen style, so that it stays greppable against the upstream repo.
 - `lunabox` stores its data next to the exe, so the manifest redirects the data root with
