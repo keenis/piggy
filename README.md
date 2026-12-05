@@ -10,6 +10,7 @@ scoop bucket add piggy https://github.com/keenis/piggy
 
 | App | What it is |
 | --- | --- |
+| `animeko` | Animeko — anime streaming/danmaku platform with Bangumi sync (Compose Multiplatform, bundled JRE) |
 | `breeze` | Flutter comic reader, comic sources via plugins |
 | `cloudy` | Third-party NetEase Cloud Music client (liquid-glass UI) |
 | `diskgenius-cn` | DiskGenius 中文版 — partition manager / data recovery (free tier) |
@@ -32,6 +33,11 @@ scoop bucket add piggy https://github.com/keenis/piggy
 - `ths-ai` was renamed from `ths-yhb` when upstream dropped the 远航版 branding for AI版.
   Renaming a manifest changes the app name, so an existing `ths-yhb` install has to be
   reinstalled to pick up this one.
+- `animeko` was taken over from the `hoilc_scoop-lemon` bucket, which still hosts other
+  apps here. It is not portable: settings and watch history live in `%APPDATA%\Him188\Ani`,
+  cache in `%LOCALAPPDATA%\Him188\Ani`, both outside the install dir, so no `persist` is
+  needed and an uninstall keeps them unless `--purge` is passed. Upstream only publishes
+  `.sha1`, so `autoupdate` pulls `$url.sha1` instead of re-downloading the 300 MB zip.
 - `mpv_PlayKit` keeps the upstream project's camelCase name rather than this bucket's
   lowercase-hyphen style, so that it stays greppable against the upstream repo.
 - `lunabox` stores its data next to the exe, so the manifest redirects the data root with
