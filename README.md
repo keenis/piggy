@@ -20,6 +20,7 @@ scoop bucket add piggy https://github.com/keenis/piggy
 | `mpv_PlayKit` | mpv-lazy config bundle (shaders, filters, Chinese-annotated conf) |
 | `mygo-music` | Native plugin-extensible music player |
 | `ths-ai` | 同花顺AI版 — the stock client formerly known as 同花顺远航版 |
+| `tubatools` | 图吧工具箱 — WinUI 3 rebuild of the PC hardware diagnostics toolbox |
 | `yuumi` | Yuumi — League of Legends in-game companion (Tauri, portable zip) |
 
 ## Notes
@@ -38,6 +39,11 @@ scoop bucket add piggy https://github.com/keenis/piggy
   cache in `%LOCALAPPDATA%\Him188\Ani`, both outside the install dir, so no `persist` is
   needed and an uninstall keeps them unless `--purge` is passed. Upstream only publishes
   `.sha1`, so `autoupdate` pulls `$url.sha1` instead of re-downloading the 300 MB zip.
+- `tubatools` also came over from `hoilc_scoop-lemon`. Its 1.9.3 asset was re-uploaded
+  upstream four minutes after the first upload, so the hash pinned elsewhere
+  (`c8bf018c…`) no longer matches the file being served; the one here is the current
+  `fed54459…`. The app keeps its state beside the exe only if `Data\.config_location`
+  contains `AppRoot`, which `post_install` writes so `persist: Data` can hold it.
 - `mpv_PlayKit` keeps the upstream project's camelCase name rather than this bucket's
   lowercase-hyphen style, so that it stays greppable against the upstream repo.
 - `lunabox` stores its data next to the exe, so the manifest redirects the data root with
