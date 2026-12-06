@@ -1,0 +1,36 @@
+{
+    "##": "Portable build of the AlkaidLab fork. The bundled install_portable.bat needs admin and stops at prompts, so it stays a manual step. Do not run it as a service next to extras/sunshine: same service name and port 47990. Config sits in config/ beside the exe, hence persisted.",
+    "version": "2026.1202.61647",
+    "description": "Sunshine fork: a game streaming host for Moonlight with HDR, virtual displays and an enhanced control panel",
+    "homepage": "https://github.com/AlkaidLab/foundation-sunshine",
+    "license": "GPL-3.0-only",
+    "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v2026.1202.61647.%E6%9D%82%E9%B1%BC/Sunshine.v2026.1202.Portable-x64.zip",
+    "hash": "3213241ffac0404e175babf41fca24ad18be1120c9998a44a24f242cc08e3c88",
+    "extract_dir": "Sunshine",
+    "bin": [
+        "sunshine.exe",
+        "tools\\dxgi-info.exe",
+        "tools\\audio-info.exe"
+    ],
+    "shortcuts": [
+        [
+            "sunshine.exe",
+            "Sunshine"
+        ]
+    ],
+    "persist": "config",
+    "notes": [
+        "Run '$dir\\install_portable.bat' as administrator to add the virtual display driver, firewall rules and gamepad support.",
+        "The web console is at https://localhost:47990/."
+    ],
+    "checkver": {
+        "github": "https://github.com/AlkaidLab/foundation-sunshine",
+        "regex": "v(\\d{4}\\.\\d{1,4}\\.\\d+)"
+    },
+    "autoupdate": {
+        "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v$version.%E6%9D%82%E9%B1%BC/Sunshine.v$majorVersion.$minorVersion.Portable-x64.zip",
+        "hash": {
+            "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v$version.%E6%9D%82%E9%B1%BC/SHA256SUMS.txt"
+        }
+    }
+}
