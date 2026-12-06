@@ -15,7 +15,6 @@ scoop bucket add piggy https://github.com/keenis/piggy
 | `cloudy` | NetEase Cloud Music client |
 | `diskgenius-cn` | DiskGenius, Chinese build |
 | `dns-benchmark` | DNS resolver benchmark (`dnspy`) |
-| `foundation-sunshine` | Sunshine fork, game streaming host for Moonlight |
 | `ghost-downloader-3` | Ghost Downloader |
 | `lunabox` | Visual novel library manager |
 | `mpv_PlayKit` | mpv config bundle |
