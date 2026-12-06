@@ -19,6 +19,12 @@
         ]
     ],
     "persist": "config",
+    "post_install": [
+        "$vbs = \"$dir\\start_sunshine.vbs\"",
+        "if (-not (Test-Path $vbs)) {",
+        "    Set-Content -Path $vbs -Encoding ASCII -Value @('Set WshShell = CreateObject(\"WScript.Shell\")', ('WshShell.Run \"' + \"$dir\\sunshine.exe\" + '\", 0, False'))",
+        "}"
+    ],
     "notes": [
         "Sunshine cannot elevate itself, so run '$dir\\install_portable.bat' as administrator once to add the virtual display driver, firewall rules and gamepad support.",
         "The web console is at https://localhost:47990/."
