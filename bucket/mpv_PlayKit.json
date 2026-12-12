@@ -7,12 +7,6 @@
         "identifier": "Unknown",
         "url": "https://github.com/hooke007/mpv_PlayKit/blob/main/LICENSE.MD"
     },
-    "notes": [
-        "维护非常杂乱的项目, 将就用吧别折腾调参, 个人推荐配置 (加到 mpv.conf):",
-        "vf = vapoursynth=\"~~/vs/MEMC_MVT_LQ.vpy\"",
-        "glsl-shaders-append = \"~~/shaders/Anime4K_AIO_optQ.glsl\"",
-        "glsl-shaders-append = \"~~/shaders/Adaptive_sharpen_lite_RT.glsl\""
-    ],
     "architecture": {
         "64bit": {
             "url": "https://github.com/hooke007/mpv_PlayKit/releases/download/20260510/mpv-lazy-20260510.exe#/dl.7z",

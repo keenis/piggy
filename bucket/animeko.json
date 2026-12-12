@@ -18,7 +18,6 @@
         ]
     ],
     "post_uninstall": "if ($purge) { Remove-Item \"$env:APPDATA\\Him188\\Ani\", \"$env:LOCALAPPDATA\\Him188\\Ani\" -Force -Recurse -ErrorAction SilentlyContinue }",
-    "notes": "Animeko 不是便携应用：设置与观看记录在 '%APPDATA%\\Him188\\Ani'，缓存在 '%LOCALAPPDATA%\\Him188\\Ani'，默认不随卸载删除（仅 'scoop uninstall --purge' 时清理）。请用 'scoop update animeko' 升级，不要用应用内更新。",
     "checkver": "github",
     "autoupdate": {
         "architecture": {

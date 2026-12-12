@@ -31,7 +31,6 @@
             "Breeze"
         ]
     ],
-    "notes": "Breeze renders web content through the Microsoft Edge WebView2 runtime (bundled with Windows 11 and most Windows 10 builds). If plugin pages stay blank, install it from https://developer.microsoft.com/microsoft-edge/webview2/",
     "checkver": {
         "github": "https://github.com/breeze-project-org/Breeze"
     },
